@@ -13,7 +13,10 @@ Intro & setup ✅
 * Start baseline: choose model (NB), embeddings (one hot vector, BOW...?), think of possible future features. ✅ 
 
 # Week 4 - 29.04
-* dummy evaluation
-* NB implemetation
+* dummy evaluation ✅ 
+* NB implemetation ✅ 
+
+# Week 5 - 06.05
+* Plan more advanced approaches
 
 
