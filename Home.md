@@ -32,6 +32,10 @@ Intro & setup ✅
 * Start with Word2Vec ONGOING (Emma & Francesca)
 
 # Week 8 - Word2Vec
-* ...
+* encode emotions
+* prepare word embeddings for CBOW and Skip-Gram
+* prepare text embeddings for CBOW and Skip-Gram
+* New NB
+* New evaluation
 
 
