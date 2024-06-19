@@ -31,11 +31,14 @@ Intro & setup ✅
 * Lemmatization ✅ (Francesca)
 * Start with Word2Vec ONGOING (Emma & Francesca)
 
-# Week 8 - Word2Vec
-* encode emotions
-* prepare word embeddings for CBOW and Skip-Gram
-* prepare text embeddings for CBOW and Skip-Gram
-* New NB
-* New evaluation
+# Week 8 -  Implementation of new embedding methods DONE
+* Vector embeddings template for new embedding methods: TF-IDF, One-Hot Vector, Word2Vec DONE (Francesca)
+* Template for new models implementation and new evaluation DONE (Emma)
+
+# Week 9 - Models Implementation and New Evaluations ONGOING
+* Finish word2vec to the embedding techniques + add it into Emma's template (Francesca)
+* Add comments, Add evaluation F1 (Emma)
+* create a main.py that merges the functions of both of the templates (use all embedding types with one model at a time) (Emma & Francesca)
+* use dataset for the embeddings (Emma & Francesca)
 
 
